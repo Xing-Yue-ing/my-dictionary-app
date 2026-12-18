@@ -16,7 +16,7 @@ st.set_page_config(page_title="词典信息智能标注系统", page_icon="📖"
 # ============================================================
 # 1. API Key
 # ============================================================
-DEEPSEEK_API_KEY = DEEPSEEK_API_KEY = st.secrets["DEEPSEEK_API_KEY"]
+DEEPSEEK_API_KEY = st.secrets["DEEPSEEK_API_KEY"]
 client = OpenAI(api_key=DEEPSEEK_API_KEY, base_url="https://api.deepseek.com")
 
 # ============================================================
